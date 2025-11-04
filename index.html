@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Заявка</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body style="font-family: Arial; text-align: center; margin-top: 50px;">
+  <video autoplay muted loop>
+    <source src="./1436812-uhd_4096_2160_24fps.mp4">
+  </video>
+  <div class="l">
+    <h2>Введите свой номер телефона</h2>
+
+  <input 
+    type="text" 
+    id="phone" 
+    placeholder="+998901234567" 
+    style="padding: 10px; width: 200px;"
+  >
+  <br><br>
+
+  <button onclick="sendToTelegram()" style="padding: 10px 20px;">
+    Отправить
+  </button>
+  </div>
+  <div class="d">
+    <h3>После окончания курса по фронтенду я решил закрепить знания и сделать <br>
+        мини-проект — веб-страницу с видеофоном и формой, где пользователь вводит <br>
+        номер телефона.</h3>
+        <p>Сделал простую страницу, где пользователь вводит номер телефона, а данные <br>
+           автоматически отправляются в мой бот через fetch-запрос.Такой подход можно <br>
+           использовать для заявок, регистрации или обратной связи без серверной логики.</p>
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
